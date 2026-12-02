@@ -26,6 +26,13 @@
   <script src="Build/EnemionWeb.loader.js"></script>
   <script>
     var canvas = document.getElementById("unity-canvas");
+    // 古い版の入力用ファイルが画面の大きさを固定してしまっても、常に窓いっぱいに戻す
+    function fillWindow() {
+      if (canvas.style.getPropertyValue("width") !== "100%") canvas.style.setProperty("width", "100%", "important");
+      if (canvas.style.getPropertyValue("height") !== "100%") canvas.style.setProperty("height", "100%", "important");
+    }
+    new MutationObserver(fillWindow).observe(canvas, { attributes: true, attributeFilter: ["style"] });
+    fillWindow();
     var config = {
       arguments: [],
       dataUrl: "Build/EnemionWeb.data",
