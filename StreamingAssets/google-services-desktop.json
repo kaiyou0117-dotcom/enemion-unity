@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1024531797284",
+    "firebase_url": "https://enemion-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "enemion",
+    "storage_bucket": "enemion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024531797284:android:37a90dce5964a5df6b8fb1",
+        "android_client_info": {
+          "package_name": "com.kaiyou.enemion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDATgACgyOdaOZ47OEh4xpQ93W3V379-Es"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
